@@ -1,0 +1,36 @@
+.learnpress-certificate-container {
+  padding: var(--section-vertical-padding) var(--section-horizontal-padding);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 125px;
+
+  .learnpress-certificate-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: left;
+    gap: 20px;
+
+    h2 {
+      font-family: var(--exo-font-family);
+      font-weight: 600;
+      font-size: 32px;
+      max-width: 350px;
+    }
+
+    p {
+      font-family: var(--jost-font-family);
+      font-weight: 400;
+      font-size: 18px;
+      max-width: 500px;
+    }
+
+    span {
+      font-family: var(--jost-font-family);
+      font-weight: 400;
+      font-size: 18px;  
+    }
+  }
+}

@@ -1,0 +1,48 @@
+.learn-press-ads-on-container {
+  padding: 0 var(--section-horizontal-padding);
+  position: relative;
+  width: 100vw;
+  height: clamp(350px, 75vh, 800px);
+  overflow: hidden;
+}
+
+.learn-press-ads-on-img {
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+}
+
+.learn-press-ads-on-content {
+  position: absolute;
+  top: clamp(80px, 15vh, 160px);
+  left: clamp(20px, 5vw, 70px);
+  text-align: left;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 3vw, 25px);
+}
+.learn-press-ads-on-content span {
+  font-family: var(--exo-font-family);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--dark-grey-color);
+}
+.learn-press-ads-on-content h2 {
+  font-family: var(--exo-font-family);
+  font-weight: 600;
+  font-size: clamp(26px, 3vw, 32px);
+  line-height: 1.2;
+  color: black;
+}
+
+.learn-press-ads-on-content p {
+  font-family: var(--jost-font-family);
+  font-weight: 400;
+  font-size: clamp(15px, 2vw, 18px);
+  line-height: 1.5;
+  max-width: 400px;
+  color: var(--dark-grey-color);
+}
