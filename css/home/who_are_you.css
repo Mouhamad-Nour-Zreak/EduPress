@@ -19,7 +19,7 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50% , -50%);
+  transform: translate(-50%, -50%);
   display: flex;
   gap: clamp(12px, 3vw, 25px);
   width: 80%;
@@ -30,6 +30,12 @@
     display: flex;
     align-items: center;
     gap: 20px;
+
+    h4 {
+      font-family: var(--exo-font-family);
+      font-weight: 600;
+      font-size: 20px;
+    }
   }
 
   .buttons {

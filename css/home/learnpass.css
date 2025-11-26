@@ -1,22 +1,22 @@
 .learn-press-ads-on-container {
   padding: 0 var(--section-horizontal-padding);
-  position: relative;
   width: 100vw;
-  height: clamp(350px, 75vh, 800px);
-  overflow: hidden;
+  height: clamp(150px, 40vh, 400px);
+  position: relative;
+  margin-bottom: var(--section-vertical-padding);
 }
 
 .learn-press-ads-on-img {
   width: 100%;
-  height: 90%;
-  object-fit: cover;
+  height: 100%;
+  object-fit: fill;
   object-position: center;
   border-radius: 20px;
 }
 
 .learn-press-ads-on-content {
   position: absolute;
-  top: clamp(80px, 15vh, 160px);
+  top: clamp(20px, 2vh, 50px);
   left: clamp(20px, 5vw, 70px);
   text-align: left;
   padding: 50px;

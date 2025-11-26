@@ -1,11 +1,14 @@
 .learnpress-certificate-container {
-  padding: var(--section-vertical-padding) var(--section-horizontal-padding);
+  padding: 0 var(--section-horizontal-padding);
 
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 125px;
 
+  .learnpress-certificate-cover-img {
+    width: clamp(500px, 35vw, 750px);
+  }
   .learnpress-certificate-content {
     display: flex;
     flex-direction: column;
@@ -30,7 +33,7 @@
     span {
       font-family: var(--jost-font-family);
       font-weight: 400;
-      font-size: 18px;  
+      font-size: 18px;
     }
   }
 }
