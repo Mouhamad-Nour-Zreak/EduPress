@@ -52,6 +52,7 @@
   }
 
   .analytics-container .analytics-card {
+    margin: 0 clamp(30px , 5vw , 50px);
     aspect-ratio: 1.5 / 1;
 
     p {
