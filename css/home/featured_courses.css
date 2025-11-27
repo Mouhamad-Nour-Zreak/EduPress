@@ -148,3 +148,84 @@
     font-family: var(--jost-font-family);
   }
 }
+
+
+@media (max-width: 768px) {
+
+  .fetured-courses-container {
+    padding: var(--section-vertical-padding) 20px;
+  }
+
+  .fetured-courses-container .courses-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    padding: 0;
+  }
+
+  .fetured-courses-container .course-card {
+    border-radius: 16px;
+  }
+
+  .fetured-courses-container .course-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .fetured-courses-container .course-category {
+    top: 12px;
+    left: 12px;
+    width: auto;
+    height: auto;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+
+  .fetured-courses-container .course-content {
+    padding: 15px;
+  }
+
+  .fetured-courses-container .course-author {
+    font-size: 14px;
+  }
+
+  .fetured-courses-container .course-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .fetured-courses-container .course-info {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .fetured-courses-container .course-info .course-info-item img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .fetured-courses-container .course-info .course-info-item span {
+    font-size: 14px;
+  }
+
+  .fetured-courses-container .divider {
+    margin: 10px 0;
+  }
+
+  .fetured-courses-container .course-card-footer {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .fetured-courses-container .course-card-footer .btn {
+    font-size: 16px;
+    padding-right: 0;
+  }
+
+  .fetured-courses-container .course-price .deleted-price,
+  .fetured-courses-container .course-price .free-price {
+    font-size: 16px;
+  }
+}

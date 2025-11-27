@@ -37,3 +37,15 @@
     }
   }
 }
+
+@media (max-width: 768px) {
+  .learnpress-certificate-container {
+    margin-top: 20px;
+    flex-direction: column-reverse;
+    gap: 25px;  
+  }
+
+  .learnpress-certificate-container .learnpress-certificate-cover-img {
+    width: 100%;
+  }
+}

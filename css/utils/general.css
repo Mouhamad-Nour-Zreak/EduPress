@@ -19,3 +19,9 @@ body::-webkit-scrollbar {
     height: 0;     
     display: none;
 }
+
+body {
+  background-color: white;
+  color: black;
+  overflow-x: hidden;
+}

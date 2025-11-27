@@ -32,307 +32,431 @@
     <link rel="stylesheet" href="./css/home/learnpass.css" />
     <link rel="stylesheet" href="./css/home/analytics.css" />
     <link rel="stylesheet" href="./css/home/learnpress_certificate.css" />
-    <link rel="stylesheet" href="./css/home/who_are_you.css">
+    <link rel="stylesheet" href="./css/home/who_are_you.css" />
+    <link rel="stylesheet" href="./css/utils/mobile-nav.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <img src="./assets/images/logo.svg" alt="app logo" />
-        <ul>
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="courses.html">Courses</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="#">Page ▼</a></li>
-          <li><a href="#">Premium Theme</a></li>
-        </ul>
-        <div class="nav-actions">
-          <a href="authentication.html">Login/Register</a>
-          <div class="search-container">
-            <input
-              type="search"
-              id="searchInput"
-              class="search-input"
-              placeholder="Search..."
-            />
-            <label for="searchInput" class="search-label">
-              <img
-                class="search-button"
-                src="./assets/images/search.svg"
-                alt="search"
+    <input type="checkbox" id="hamburger-toggle" class="hamburger-toggle" />
+
+    <div class="page-container">
+      <header>
+        <nav>
+          <img src="./assets/images/logo.svg" alt="app logo" />
+          <ul>
+            <li class="active"><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Page ▼</a></li>
+            <li><a href="#">Premium Theme</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a href="authentication.html">Login/Register</a>
+            <div class="search-container">
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search..."
               />
-            </label>
+              <label for="searchInput" class="search-label">
+                <img
+                  class="search-button"
+                  src="./assets/images/search.svg"
+                  alt="search"
+                />
+              </label>
+            </div>
+          </div>
+          <label for="hamburger-toggle" class="hamburger-menu">
+            <img src="./assets/images/menu.png" alt="burger menu" />
+          </label>
+        </nav>
+        <div class="hero">
+          <img
+            src="./assets/images/hero-background.png"
+            alt="Hero Background"
+            class="hero-img"
+          />
+
+          <div class="hero-content">
+            <h1>Build Skills with Online Course</h1>
+            <p>
+              We denounce with righteous indignation and dislike men who are so
+              beguiled and demoralized that cannot trouble.
+            </p>
+
+            <button class="primary-button">Posts comment</button>
           </div>
         </div>
-      </nav>
-      <div class="hero">
-        <img
-          src="./assets/images/hero-background.png"
-          alt="Hero Background"
-          class="hero-img"
-        />
+      </header>
 
-        <div class="hero-content">
-          <h1>Build Skills with Online Course</h1>
-          <p>
-            We denounce with righteous indignation and dislike men who are so
-            beguiled and demoralized that cannot trouble.
-          </p>
+      <main>
+        <!-- Section 1 -->
+        <section class="top-categories-container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Top Categories</h2>
+              <p class="section-label">Explore our Popular Categories</p>
+            </div>
+            <button class="section-button">All categories</button>
+          </div>
+          <div class="categories-grid">
+            <div class="category-card">
+              <img src="./assets/images/cat1.svg" alt="Art & Design" />
+              <h3>Art & Design</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat2.svg" alt="Art & Design" />
+              <h3>Development</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat3.svg" alt="Art & Design" />
+              <h3>Communication</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat4.svg" alt="Art & Design" />
+              <h3>Videography</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat5.svg" alt="Art & Design" />
+              <h3>Marketing</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat6.svg" alt="Art & Design" />
+              <h3>Content writing</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat7.svg" alt="Art & Design" />
+              <h3>Finance</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="category-card">
+              <img src="./assets/images/cat8.svg" alt="Art & Design" />
+              <h3>Science</h3>
+              <p>38 Courses</p>
+            </div>
+            <div class="section-button-mobile-container">
+              <button class="section-button-mobile">All categories</button>
+            </div>
+          </div>
+        </section>
 
-          <button class="primary-button">Posts comment</button>
+        <!-- Section 2 -->
+        <section class="fetured-courses-container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Featured Courses</h2>
+              <p class="section-label">Explore our Popular Courses</p>
+            </div>
+            <button class="section-button">All Courses</button>
+          </div>
+          <div class="courses-grid">
+            <!-- Card 1 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/c1.png" alt="Course Thumbnail" />
+                <div class="course-category">Photography</div>
+              </div>
+              <div class="course-content">
+                <p class="course-author"><span>by</span> Determined-Poitras</p>
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>2Weeks</span>
+                  </div>
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs2.svg" alt="watch icon" />
+                    <span>156 Students</span>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="course-card-footer">
+                  <div class="course-price">
+                    <span class="deleted-price">$29</span>
+                    <span class="free-price">Free</span>
+                  </div>
+                  <button class="btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/c2.png" alt="Course Thumbnail" />
+                <div class="course-category">Photography</div>
+              </div>
+              <div class="course-content">
+                <p class="course-author"><span>by</span> Determined-Poitras</p>
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>2Weeks</span>
+                  </div>
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs2.svg" alt="watch icon" />
+                    <span>156 Students</span>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="course-card-footer">
+                  <div class="course-price">
+                    <span class="deleted-price">$29</span>
+                    <span class="free-price">Free</span>
+                  </div>
+                  <button class="btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/c3.png" alt="Course Thumbnail" />
+                <div class="course-category">Photography</div>
+              </div>
+              <div class="course-content">
+                <p class="course-author"><span>by</span> Determined-Poitras</p>
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>2Weeks</span>
+                  </div>
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs2.svg" alt="watch icon" />
+                    <span>156 Students</span>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="course-card-footer">
+                  <div class="course-price">
+                    <span class="deleted-price">$29</span>
+                    <span class="free-price">Free</span>
+                  </div>
+                  <button class="btn">View More</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="section-button-mobile-container">
+            <button class="section-button-mobile">All Courses</button>
+          </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="learn-press-ads-on-container">
+          <img
+            src="./assets/images/section3.png"
+            alt="learnpass Background"
+            class="learn-press-ads-on-img"
+          />
+          <div class="learn-press-ads-on-content">
+            <span>GET MORE POWER FROM</span>
+            <h2>LearnPress Add-Ons</h2>
+            <p>
+              The next level of LearnPress - LMS WordPress Plugin. More
+              Powerful, Flexible and Magical Inside.
+            </p>
+            <button class="primary-button">Explorer course</button>
+          </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="analytics-container">
+          <div class="analytics-grid">
+            <div class="analytics-card">
+              <h3>25K+</h3>
+              <p>Active Students</p>
+            </div>
+            <div class="analytics-card">
+              <h3>899</h3>
+              <p>Total Courses</p>
+            </div>
+            <div class="analytics-card">
+              <h3>158</h3>
+              <p>instructor</p>
+            </div>
+            <div class="analytics-card">
+              <h3>100%</h3>
+              <p>Satisfaction rate</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section class="learnpress-certificate-container">
+          <img
+            class="learnpress-certificate-cover-img"
+            src="./assets/images/section4.svg"
+            alt="LMS image"
+          />
+          <div class="learnpress-certificate-content">
+            <h2>Grow Us Your Skill With LearnPress LMS</h2>
+            <p>
+              We denounce with righteous indignation and dislike men who are so
+              beguiled and demoralized that cannot trouble.
+            </p>
+            <div>
+              <img src="./assets/images/right.svg" alt="right image" />
+              <span>Certification</span>
+            </div>
+            <div>
+              <img src="./assets/images/right.svg" alt="right image" />
+              <span>Certification</span>
+            </div>
+            <div>
+              <img src="./assets/images/right.svg" alt="right image" />
+              <span>Certification</span>
+            </div>
+            <div>
+              <img src="./assets/images/right.svg" alt="right image" />
+              <span>Certification</span>
+            </div>
+            <button class="primary-button">Explore Courses</button>
+          </div>
+        </section>
+
+        <!-- Section 6 -->
+        <section class="who-you-are-container">
+          <img
+            src="./assets/images/section6.png"
+            alt="learnpass Background"
+            class="who-you-are-img"
+          />
+          <div class="who-you-are-content">
+            <div class="title">
+              <img src="./assets/images/student.svg" alt="student icon" />
+              <h4>Let’s Start With Academy LMS</h4>
+            </div>
+            <div class="buttons">
+              <button class="secondary-button">I’m a student</button>
+              <button class="primary-button">Become an Instructor</button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <div class="logo">
+                <img src="./assets/images/logo.svg" alt="app logo" />
+              </div>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+            </div>
+
+            <div class="footer-section">
+              <h3>GET HELP</h3>
+              <ul>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">Latest Articles</a></li>
+                <li><a href="FAQs.html">FAQ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h3>PROGRAMS</h3>
+              <ul>
+                <li><a href="#">Art & Design</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">IT & Software</a></li>
+                <li><a href="#">Languages</a></li>
+                <li><a href="#">Programming</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h3>CONTACT US</h3>
+              <div class="contact-info">
+                <p>
+                  Address: 2321 New Design Str, Lorem Ipsum10 Hudson Yards, USA
+                </p>
+                <p>Tel: + (123) 2500-567-8988</p>
+                <p>Mail: supportlms@gmail.com</p>
+              </div>
+              <div class="social-icons">
+                <a href="#"
+                  ><img src="./assets/images/facebook.svg" alt="facebook icon"
+                /></a>
+                <a href="#" aria-label="Pinterest"
+                  ><img src="./assets/images/pintrest.svg" alt="pintrest icon"
+                /></a>
+                <a href="#" aria-label="Twitter"
+                  ><img src="./assets/images/x.svg" alt="x icon"
+                /></a>
+                <a href="#" aria-label="Instagram"
+                  ><img
+                    src="./assets/images/instagram.svg"
+                    alt="instagram icon"
+                /></a>
+                <a href="#" aria-label="YouTube"
+                  ><img src="./assets/images/youtube.svg" alt="youtube icon"
+                /></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>Copyright © 2024 LearnPress LMS | Powered by ThimPress</p>
+          </div>
         </div>
+      </footer>
+    </div>
+
+    <div class="mobile-nav">
+      <div class="mobile-nav-header">
+        <img src="./assets/images/logo.svg" alt="app logo" />
+        <label for="hamburger-toggle" class="close-menu">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </label>
       </div>
-    </header>
-
-    <main>
-      <!-- Section 1 -->
-      <section class="top-categories-container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Top Categories</h2>
-            <p class="section-label">Explore our Popular Categories</p>
-          </div>
-          <button class="section-button">All categories</button>
-        </div>
-        <div class="categories-grid">
-          <div class="category-card">
-            <img src="./assets/images/cat1.svg" alt="Art & Design" />
-            <h3>Art & Design</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat2.svg" alt="Art & Design" />
-            <h3>Development</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat3.svg" alt="Art & Design" />
-            <h3>Communication</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat4.svg" alt="Art & Design" />
-            <h3>Videography</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat5.svg" alt="Art & Design" />
-            <h3>Marketing</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat6.svg" alt="Art & Design" />
-            <h3>Content writing</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat7.svg" alt="Art & Design" />
-            <h3>Finance</h3>
-            <p>38 Courses</p>
-          </div>
-          <div class="category-card">
-            <img src="./assets/images/cat8.svg" alt="Art & Design" />
-            <h3>Science</h3>
-            <p>38 Courses</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 2 -->
-      <section class="fetured-courses-container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Featured Courses</h2>
-            <p class="section-label">Explore our Popular Courses</p>
-          </div>
-          <button class="section-button">All Courses</button>
-        </div>
-        <div class="courses-grid">
-          <!-- Card 1 -->
-          <div class="course-card">
-            <div class="course-image">
-              <img src="./assets/images/c1.png" alt="Course Thumbnail" />
-              <div class="course-category">Photography</div>
-            </div>
-            <div class="course-content">
-              <p class="course-author"><span>by</span> Determined-Poitras</p>
-              <h3 class="course-title">
-                Create an LMS Website with LearnPress
-              </h3>
-              <div class="course-info">
-                <div class="course-info-item">
-                  <img src="./assets/images/cs1.svg" alt="study icon" />
-                  <span>2Weeks</span>
-                </div>
-                <div class="course-info-item">
-                  <img src="./assets/images/cs2.svg" alt="watch icon" />
-                  <span>156 Students</span>
-                </div>
-              </div>
-              <div class="divider"></div>
-              <div class="course-card-footer">
-                <div class="course-price">
-                  <span class="deleted-price">$29</span>
-                  <span class="free-price">Free</span>
-                </div>
-                <button class="btn">View More</button>
-              </div>
-            </div>
-          </div>
-          <!-- Card 2 -->
-          <div class="course-card">
-            <div class="course-image">
-              <img src="./assets/images/c2.png" alt="Course Thumbnail" />
-              <div class="course-category">Photography</div>
-            </div>
-            <div class="course-content">
-              <p class="course-author"><span>by</span> Determined-Poitras</p>
-              <h3 class="course-title">
-                Create an LMS Website with LearnPress
-              </h3>
-              <div class="course-info">
-                <div class="course-info-item">
-                  <img src="./assets/images/cs1.svg" alt="study icon" />
-                  <span>2Weeks</span>
-                </div>
-                <div class="course-info-item">
-                  <img src="./assets/images/cs2.svg" alt="watch icon" />
-                  <span>156 Students</span>
-                </div>
-              </div>
-              <div class="divider"></div>
-              <div class="course-card-footer">
-                <div class="course-price">
-                  <span class="deleted-price">$29</span>
-                  <span class="free-price">Free</span>
-                </div>
-                <button class="btn">View More</button>
-              </div>
-            </div>
-          </div>
-          <!-- Card 3 -->
-          <div class="course-card">
-            <div class="course-image">
-              <img src="./assets/images/c3.png" alt="Course Thumbnail" />
-              <div class="course-category">Photography</div>
-            </div>
-            <div class="course-content">
-              <p class="course-author"><span>by</span> Determined-Poitras</p>
-              <h3 class="course-title">
-                Create an LMS Website with LearnPress
-              </h3>
-              <div class="course-info">
-                <div class="course-info-item">
-                  <img src="./assets/images/cs1.svg" alt="study icon" />
-                  <span>2Weeks</span>
-                </div>
-                <div class="course-info-item">
-                  <img src="./assets/images/cs2.svg" alt="watch icon" />
-                  <span>156 Students</span>
-                </div>
-              </div>
-              <div class="divider"></div>
-              <div class="course-card-footer">
-                <div class="course-price">
-                  <span class="deleted-price">$29</span>
-                  <span class="free-price">Free</span>
-                </div>
-                <button class="btn">View More</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 3 -->
-      <section class="learn-press-ads-on-container">
+      <ul class="mobile-nav-links">
+        <li class="active"><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#">Page ▼</a></li>
+        <li><a href="#">Premium Theme</a></li>
+      </ul>
+      <div class="mobile-search-container">
+        <input type="search" class="mobile-search-input" placeholder="Search" />
         <img
-          src="./assets/images/section3.png"
-          alt="learnpass Background"
-          class="learn-press-ads-on-img"
+          class="mobile-search-button"
+          src="./assets/images/pure_search.svg"
+          alt="search"
         />
-        <div class="learn-press-ads-on-content">
-          <span>GET MORE POWER FROM</span>
-          <h2>LearnPress Add-Ons</h2>
-          <p>
-            The next level of LearnPress - LMS WordPress Plugin. More Powerful,
-            Flexible and Magical Inside.
-          </p>
-          <button class="primary-button">Explorer course</button>
-        </div>
-      </section>
-
-      <!-- Section 4 -->
-      <section class="analytics-container">
-        <div class="analytics-grid">
-          <div class="analytics-card">
-            <h3>25K+</h3>
-            <p>Active Students</p>
-          </div>
-          <div class="analytics-card">
-            <h3>899</h3>
-            <p>Total Courses</p>
-          </div>
-          <div class="analytics-card">
-            <h3>158</h3>
-            <p>instructor</p>
-          </div>
-          <div class="analytics-card">
-            <h3>100%</h3>
-            <p>Satisfaction rate</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 5 -->
-      <section class="learnpress-certificate-container">
-        <img class="learnpress-certificate-cover-img" src="./assets/images/section4.svg" alt="LMS image" />
-        <div class="learnpress-certificate-content">
-          <h2>Grow Us Your Skill With LearnPress LMS</h2>
-          <p>
-            We denounce with righteous indignation and dislike men who are so
-            beguiled and demoralized that cannot trouble.
-          </p>
-          <div>
-            <img src="./assets/images/right.svg" alt="right image" />
-            <span>Certification</span>
-          </div>
-          <div>
-            <img src="./assets/images/right.svg" alt="right image" />
-            <span>Certification</span>
-          </div>
-          <div>
-            <img src="./assets/images/right.svg" alt="right image" />
-            <span>Certification</span>
-          </div>
-          <div>
-            <img src="./assets/images/right.svg" alt="right image" />
-            <span>Certification</span>
-          </div>
-          <button class="primary-button">Explore Courses</button>
-        </div>
-      </section>
-
-      <!-- Section 6 -->
-      <section class="who-you-are-container">
-        <img
-          src="./assets/images/section6.png"
-          alt="learnpass Background"
-          class="who-you-are-img"
-        />
-        <div class="who-you-are-content">
-          <div class="title">
-            <img src="./assets/images/student.svg" alt="student icon" />
-            <h4>Let’s Start With Academy LMS</h4>
-          </div>
-          <div class="buttons">
-            <button class="secondary-button">I’m a student</button>
-            <button class="primary-button">Become an Instructor</button>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <!-- TODO: Make Footer -->
-    </footer>
+      </div>
+      <button class="primary-button mobile-login-button">
+        <a href="authentication.html">Login</a>
+      </button>
+    </div>
   </body>
 </html>

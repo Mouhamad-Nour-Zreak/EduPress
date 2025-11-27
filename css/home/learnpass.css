@@ -46,3 +46,40 @@
   max-width: 400px;
   color: var(--dark-grey-color);
 }
+@media (max-width: 768px) {
+
+  .learn-press-ads-on-container {
+    height: auto; 
+    padding: 50px 20px; 
+    background: linear-gradient(135deg, #B5FFE7, #FDC1C1);
+    border-radius: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .learn-press-ads-on-img {
+    display: none;
+  }
+
+  .learn-press-ads-on-content {
+    position: static; 
+    padding: 0;
+    text-align: center;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .learn-press-ads-on-content span {
+    font-size: 14px;
+  }
+
+  .learn-press-ads-on-content h2 {
+    font-size: 24px;
+  }
+
+  .learn-press-ads-on-content p {
+    font-size: 15px;
+    max-width: 100%;
+  }
+}
