@@ -159,7 +159,7 @@
   .fetured-courses-container .courses-grid {
     grid-template-columns: repeat(1, 1fr);
     gap: 20px;
-    padding: 0;
+    padding: 20px 0;
   }
 
   .fetured-courses-container .course-card {

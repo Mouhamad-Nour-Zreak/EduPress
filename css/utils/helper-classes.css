@@ -68,7 +68,7 @@
   transition: all 0.3s ease;
 }
 
-.section-button:hover {
+.section-button.section-button:hover {
   transform: scale(1.05);
   background-color: var(--primary-color);
   color: #ffffff;
@@ -103,7 +103,6 @@
     border-radius: 24px;
     background-color: transparent;
     transition: all 0.3s ease;
-    margin-top: 30px;
   }
 
   .section-button-mobile-container {

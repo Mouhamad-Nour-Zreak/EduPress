@@ -23,5 +23,4 @@ body::-webkit-scrollbar {
 body {
   background-color: white;
   color: black;
-  overflow-x: hidden;
 }
