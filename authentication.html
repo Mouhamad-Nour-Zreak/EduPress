@@ -23,43 +23,149 @@
     />
     <!-- CSS files -->
     <link rel="stylesheet" href="./css/utils/general.css" />
-    <link rel="stylesheet" href="./css/utils/nav.css">
-    <link rel="stylesheet" href="./css/utils/footer.css">
+    <link rel="stylesheet" href="./css/home/hero.css" />
+    <link rel="stylesheet" href="./css/utils/helper-classes.css" />
+    <link rel="stylesheet" href="./css/utils/nav.css" />
+    <link rel="stylesheet" href="./css/utils/footer.css" />
+    <link rel="stylesheet" href="./css/utils/mobile-nav.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <img src="./assets/images/logo.svg" alt="app logo" />
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="courses.html">Courses</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="#">Page ▼</a></li>
-          <li><a href="#">Premium Theme</a></li>
-        </ul>
-        <div class="nav-actions">
-          <a href="authentication.html" class="login-active">Login/Register</a>
-          <div class="search-container">
-            <input
-              type="search"
-              id="searchInput"
-              class="search-input"
-              placeholder="Search..."
-            />
-            <label for="searchInput" class="search-label">
-              <img
-                class="search-button"
-                src="./assets/images/search.svg"
-                alt="search"
+    <input type="checkbox" id="hamburger-toggle" class="hamburger-toggle" />
+
+    <div class="page-container">
+      <header>
+        <nav>
+          <img src="./assets/images/logo.svg" alt="app logo" />
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Page ▼</a></li>
+            <li><a href="#">Premium Theme</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a href="authentication.html">Login/Register</a>
+            <div class="search-container">
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search..."
               />
-            </label>
+              <label for="searchInput" class="search-label">
+                <img
+                  class="search-button"
+                  src="./assets/images/search.svg"
+                  alt="search"
+                />
+              </label>
+            </div>
+          </div>
+          <label for="hamburger-toggle" class="hamburger-menu">
+            <img src="./assets/images/menu.png" alt="burger menu" />
+          </label>
+        </nav>
+      </header>
+
+      <main></main>
+
+      <!-- Footer -->
+      <footer>
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <div class="logo">
+                <img src="./assets/images/logo.svg" alt="app logo" />
+              </div>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+            </div>
+
+            <div class="footer-section">
+              <h3>GET HELP</h3>
+              <ul>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">Latest Articles</a></li>
+                <li><a href="FAQs.html">FAQ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h3>PROGRAMS</h3>
+              <ul>
+                <li><a href="#">Art & Design</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">IT & Software</a></li>
+                <li><a href="#">Languages</a></li>
+                <li><a href="#">Programming</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h3>CONTACT US</h3>
+              <div class="contact-info">
+                <p>
+                  Address: 2321 New Design Str, Lorem Ipsum10 Hudson Yards, USA
+                </p>
+                <p>Tel: + (123) 2500-567-8988</p>
+                <p>Mail: supportlms@gmail.com</p>
+              </div>
+              <div class="social-icons">
+                <a href="#"
+                  ><img src="./assets/images/facebook.svg" alt="facebook icon"
+                /></a>
+                <a href="#" aria-label="Pinterest"
+                  ><img src="./assets/images/pintrest.svg" alt="pintrest icon"
+                /></a>
+                <a href="#" aria-label="Twitter"
+                  ><img src="./assets/images/x.svg" alt="x icon"
+                /></a>
+                <a href="#" aria-label="Instagram"
+                  ><img
+                    src="./assets/images/instagram.svg"
+                    alt="instagram icon"
+                /></a>
+                <a href="#" aria-label="YouTube"
+                  ><img src="./assets/images/youtube.svg" alt="youtube icon"
+                /></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>Copyright © 2024 LearnPress LMS | Powered by ThimPress</p>
           </div>
         </div>
-      </nav>
-    </header>
-
-    <main>
-      <p>Auth</p>
-    </main>
+      </footer>
+    </div>
+    <!-- mobile nav -->
+    <div class="mobile-nav">
+      <div class="mobile-nav-header">
+        <img src="./assets/images/logo.svg" alt="app logo" />
+        <label for="hamburger-toggle" class="close-menu">
+          <img src="./assets/images/close.png" alt="close button" />
+        </label>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#">Page ▼</a></li>
+        <li><a href="#">Premium Theme</a></li>
+      </ul>
+      <div class="mobile-search-container">
+        <input type="search" class="mobile-search-input" placeholder="Search" />
+        <img
+          class="mobile-search-button"
+          src="./assets/images/pure_search.svg"
+          alt="search"
+        />
+      </div>
+      <a href="authentication.html" class="primary-button mobile-login-button">
+        Login
+      </a>
+    </div>
   </body>
 </html>

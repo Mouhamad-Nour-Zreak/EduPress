@@ -132,7 +132,7 @@
     display: block;
   }
 
-  .primary-button:active {
+  .primary-button.primary-button:active {
     transform: scale(1.05);
     background-color: white;
     color: var(--primary-color);

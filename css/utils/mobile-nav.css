@@ -107,12 +107,7 @@
   align-self: center;
   padding: 10px 60px;
   margin-top: clamp(50px, 10vw, 70px);
-}
-
-.mobile-login-button.mobile-login-button a {
-  text-align: center;
   text-decoration: none;
-  color: white;
   font-family: var(--jost-font-family);
   font-weight: 500;
   font-size: 18px;
