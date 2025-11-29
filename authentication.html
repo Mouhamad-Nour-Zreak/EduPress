@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="./css/utils/nav.css" />
     <link rel="stylesheet" href="./css/utils/footer.css" />
     <link rel="stylesheet" href="./css/utils/mobile-nav.css" />
+    <link rel="stylesheet" href="./css/authentication/auth.css">
   </head>
   <body>
     <input type="checkbox" id="hamburger-toggle" class="hamburger-toggle" />
@@ -72,7 +73,127 @@
         </div>
       </header>
 
-      <main></main>
+      <main>
+        <section class="auth-section">
+          <div class="auth-container">
+            <!-- Login Form -->
+            <div class="form-card">
+              <h2 class="form-title">Login</h2>
+              <form>
+                <div class="form-group">
+                  <input
+                    type="text"
+                    class="form-input"
+                    placeholder="Email or username*"
+                    required
+                  />
+                </div>
+
+                <div class="form-group password-group">
+                  <input
+                    type="password"
+                    id="login-password"
+                    class="form-input"
+                    placeholder="Password*"
+                    required
+                  />
+                  <label class="password-toggle" for="login-password-toggle">
+                    <input
+                      type="checkbox"
+                      id="login-password-toggle"
+                      class="password-toggle-checkbox"
+                    />
+                    <span class="toggle-icon"></span>
+                  </label>
+                </div>
+
+                <div class="checkbox-group">
+                  <input
+                    type="checkbox"
+                    id="remember-me"
+                    class="checkbox-input"
+                  />
+                  <label for="remember-me" class="checkbox-label"
+                    >Remember me</label
+                  >
+                </div>
+
+                <button type="submit" class="primary-button submit-button">
+                  Login
+                </button>
+
+                <div class="forgot-password">
+                  <a href="#">Lost your password?</a>
+                </div>
+              </form>
+            </div>
+
+            <!-- Register Form -->
+            <div class="form-card">
+              <h2 class="form-title">Register</h2>
+              <form>
+                <div class="form-group">
+                  <input
+                    type="email"
+                    class="form-input"
+                    placeholder="Email*"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <input
+                    type="text"
+                    class="form-input"
+                    placeholder="Username*"
+                    required
+                  />
+                </div>
+
+                <div class="form-group password-group">
+                  <input
+                    type="password"
+                    id="register-password"
+                    class="form-input"
+                    placeholder="Password*"
+                    required
+                  />
+                  <label class="password-toggle" for="register-password-toggle">
+                    <input
+                      type="checkbox"
+                      id="register-password-toggle"
+                      class="password-toggle-checkbox"
+                    />
+                    <span class="toggle-icon"></span>
+                  </label>
+                </div>
+
+                <div class="form-group password-group">
+                  <input
+                    type="password"
+                    id="confirm-password"
+                    class="form-input"
+                    placeholder="Confirm Password*"
+                    required
+                  />
+                  <label class="password-toggle" for="confirm-password-toggle">
+                    <input
+                      type="checkbox"
+                      id="confirm-password-toggle"
+                      class="password-toggle-checkbox"
+                    />
+                    <span class="toggle-icon"></span>
+                  </label>
+                </div>
+
+                <button type="submit" class="primary-button submit-button">
+                  Register
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
 
       <!-- Footer -->
       <footer>
