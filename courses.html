@@ -74,6 +74,14 @@
       </header>
 
       <main>
+        <input
+          type="radio"
+          name="view"
+          id="grid-view"
+          class="view-toggle"
+          checked
+        />
+        <input type="radio" name="view" id="list-view" class="view-toggle" />
         <section class="all-courses-container">
           <div class="courses-header">
             <h2 class="section-title">All Courses</h2>
@@ -90,16 +98,20 @@
                   alt="search"
                 />
               </div>
-              <img
-                src="./assets/images/network.svg"
-                class="network-view"
-                alt="network"
-              />
-              <img
-                src="./assets/images/menu.svg"
-                class="menu-view"
-                alt="menu"
-              />
+              <label for="grid-view" class="view-label">
+                <img
+                  src="./assets/images/network.svg"
+                  class="network-view"
+                  alt="network"
+                />
+              </label>
+              <label for="list-view" class="view-label">
+                <img
+                  src="./assets/images/menu.svg"
+                  class="menu-view"
+                  alt="menu"
+                />
+              </label>
             </div>
           </div>
           <div class="courses-grid">
@@ -110,27 +122,41 @@
                 <div class="course-category">Photography</div>
               </div>
               <div class="course-content">
-                <p class="course-author"><span>by</span> Determined-Poitras</p>
-                <h3 class="course-title">
-                  Create an LMS Website with LearnPress
-                </h3>
-                <div class="course-info">
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs1.svg" alt="study icon" />
-                    <span>2Weeks</span>
-                  </div>
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs2.svg" alt="watch icon" />
-                    <span>156 Students</span>
+                <div class="course-content-main">
+                  <p class="course-author">
+                    <span>by</span> Determined-Poitras
+                  </p>
+                  <h3 class="course-title">
+                    Create an LMS Website with LearnPress
+                  </h3>
+                  <div class="course-info">
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs1.svg" alt="study icon" />
+                      <span>2Weeks</span>
+                    </div>
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs2.svg" alt="watch icon" />
+                      <span>156 Students</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs3.svg" alt="watch icon" />
+                      <span>All Levels</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs4.svg" alt="watch icon" />
+                      <span>20 Lessons</span>
+                    </div>
                   </div>
                 </div>
-                <div class="divider"></div>
-                <div class="course-card-footer">
-                  <div class="course-price">
-                    <span class="deleted-price">$29</span>
-                    <span class="free-price">Free</span>
+                <div class="course-content-footer">
+                  <div class="divider"></div>
+                  <div class="course-card-footer">
+                    <div class="course-price">
+                      <span class="deleted-price">$29</span>
+                      <span class="free-price">Free</span>
+                    </div>
+                    <button class="btn">View More</button>
                   </div>
-                  <button class="btn">View More</button>
                 </div>
               </div>
             </div>
@@ -141,27 +167,41 @@
                 <div class="course-category">Photography</div>
               </div>
               <div class="course-content">
-                <p class="course-author"><span>by</span> Determined-Poitras</p>
-                <h3 class="course-title">
-                  Create an LMS Website with LearnPress
-                </h3>
-                <div class="course-info">
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs1.svg" alt="study icon" />
-                    <span>2Weeks</span>
-                  </div>
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs2.svg" alt="watch icon" />
-                    <span>156 Students</span>
+                <div class="course-content-main">
+                  <p class="course-author">
+                    <span>by</span> Determined-Poitras
+                  </p>
+                  <h3 class="course-title">
+                    Create an LMS Website with LearnPress
+                  </h3>
+                  <div class="course-info">
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs1.svg" alt="study icon" />
+                      <span>2Weeks</span>
+                    </div>
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs2.svg" alt="watch icon" />
+                      <span>156 Students</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs3.svg" alt="watch icon" />
+                      <span>All Levels</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs4.svg" alt="watch icon" />
+                      <span>20 Lessons</span>
+                    </div>
                   </div>
                 </div>
-                <div class="divider"></div>
-                <div class="course-card-footer">
-                  <div class="course-price">
-                    <span class="deleted-price">$29</span>
-                    <span class="free-price">Free</span>
+                <div class="course-content-footer">
+                  <div class="divider"></div>
+                  <div class="course-card-footer">
+                    <div class="course-price">
+                      <span class="deleted-price">$29</span>
+                      <span class="free-price">Free</span>
+                    </div>
+                    <button class="btn">View More</button>
                   </div>
-                  <button class="btn">View More</button>
                 </div>
               </div>
             </div>
@@ -172,27 +212,41 @@
                 <div class="course-category">Photography</div>
               </div>
               <div class="course-content">
-                <p class="course-author"><span>by</span> Determined-Poitras</p>
-                <h3 class="course-title">
-                  Create an LMS Website with LearnPress
-                </h3>
-                <div class="course-info">
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs1.svg" alt="study icon" />
-                    <span>2Weeks</span>
-                  </div>
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs2.svg" alt="watch icon" />
-                    <span>156 Students</span>
+                <div class="course-content-main">
+                  <p class="course-author">
+                    <span>by</span> Determined-Poitras
+                  </p>
+                  <h3 class="course-title">
+                    Create an LMS Website with LearnPress
+                  </h3>
+                  <div class="course-info">
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs1.svg" alt="study icon" />
+                      <span>2Weeks</span>
+                    </div>
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs2.svg" alt="watch icon" />
+                      <span>156 Students</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs3.svg" alt="watch icon" />
+                      <span>All Levels</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs4.svg" alt="watch icon" />
+                      <span>20 Lessons</span>
+                    </div>
                   </div>
                 </div>
-                <div class="divider"></div>
-                <div class="course-card-footer">
-                  <div class="course-price">
-                    <span class="deleted-price">$29</span>
-                    <span class="free-price">Free</span>
+                <div class="course-content-footer">
+                  <div class="divider"></div>
+                  <div class="course-card-footer">
+                    <div class="course-price">
+                      <span class="deleted-price">$29</span>
+                      <span class="free-price">Free</span>
+                    </div>
+                    <button class="btn">View More</button>
                   </div>
-                  <button class="btn">View More</button>
                 </div>
               </div>
             </div>
@@ -203,27 +257,41 @@
                 <div class="course-category">Photography</div>
               </div>
               <div class="course-content">
-                <p class="course-author"><span>by</span> Determined-Poitras</p>
-                <h3 class="course-title">
-                  Create an LMS Website with LearnPress
-                </h3>
-                <div class="course-info">
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs1.svg" alt="study icon" />
-                    <span>2Weeks</span>
-                  </div>
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs2.svg" alt="watch icon" />
-                    <span>156 Students</span>
+                <div class="course-content-main">
+                  <p class="course-author">
+                    <span>by</span> Determined-Poitras
+                  </p>
+                  <h3 class="course-title">
+                    Create an LMS Website with LearnPress
+                  </h3>
+                  <div class="course-info">
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs1.svg" alt="study icon" />
+                      <span>2Weeks</span>
+                    </div>
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs2.svg" alt="watch icon" />
+                      <span>156 Students</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs3.svg" alt="watch icon" />
+                      <span>All Levels</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs4.svg" alt="watch icon" />
+                      <span>20 Lessons</span>
+                    </div>
                   </div>
                 </div>
-                <div class="divider"></div>
-                <div class="course-card-footer">
-                  <div class="course-price">
-                    <span class="deleted-price">$29</span>
-                    <span class="free-price">Free</span>
+                <div class="course-content-footer">
+                  <div class="divider"></div>
+                  <div class="course-card-footer">
+                    <div class="course-price">
+                      <span class="deleted-price">$29</span>
+                      <span class="free-price">Free</span>
+                    </div>
+                    <button class="btn">View More</button>
                   </div>
-                  <button class="btn">View More</button>
                 </div>
               </div>
             </div>
@@ -234,27 +302,41 @@
                 <div class="course-category">Photography</div>
               </div>
               <div class="course-content">
-                <p class="course-author"><span>by</span> Determined-Poitras</p>
-                <h3 class="course-title">
-                  Create an LMS Website with LearnPress
-                </h3>
-                <div class="course-info">
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs1.svg" alt="study icon" />
-                    <span>2Weeks</span>
-                  </div>
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs2.svg" alt="watch icon" />
-                    <span>156 Students</span>
+                <div class="course-content-main">
+                  <p class="course-author">
+                    <span>by</span> Determined-Poitras
+                  </p>
+                  <h3 class="course-title">
+                    Create an LMS Website with LearnPress
+                  </h3>
+                  <div class="course-info">
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs1.svg" alt="study icon" />
+                      <span>2Weeks</span>
+                    </div>
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs2.svg" alt="watch icon" />
+                      <span>156 Students</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs3.svg" alt="watch icon" />
+                      <span>All Levels</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs4.svg" alt="watch icon" />
+                      <span>20 Lessons</span>
+                    </div>
                   </div>
                 </div>
-                <div class="divider"></div>
-                <div class="course-card-footer">
-                  <div class="course-price">
-                    <span class="deleted-price">$29</span>
-                    <span class="free-price">Free</span>
+                <div class="course-content-footer">
+                  <div class="divider"></div>
+                  <div class="course-card-footer">
+                    <div class="course-price">
+                      <span class="deleted-price">$29</span>
+                      <span class="free-price">Free</span>
+                    </div>
+                    <button class="btn">View More</button>
                   </div>
-                  <button class="btn">View More</button>
                 </div>
               </div>
             </div>
@@ -265,27 +347,41 @@
                 <div class="course-category">Photography</div>
               </div>
               <div class="course-content">
-                <p class="course-author"><span>by</span> Determined-Poitras</p>
-                <h3 class="course-title">
-                  Create an LMS Website with LearnPress
-                </h3>
-                <div class="course-info">
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs1.svg" alt="study icon" />
-                    <span>2Weeks</span>
-                  </div>
-                  <div class="course-info-item">
-                    <img src="./assets/images/cs2.svg" alt="watch icon" />
-                    <span>156 Students</span>
+                <div class="course-content-main">
+                  <p class="course-author">
+                    <span>by</span> Determined-Poitras
+                  </p>
+                  <h3 class="course-title">
+                    Create an LMS Website with LearnPress
+                  </h3>
+                  <div class="course-info">
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs1.svg" alt="study icon" />
+                      <span>2Weeks</span>
+                    </div>
+                    <div class="course-info-item">
+                      <img src="./assets/images/cs2.svg" alt="watch icon" />
+                      <span>156 Students</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs3.svg" alt="watch icon" />
+                      <span>All Levels</span>
+                    </div>
+                    <div class="course-info-item list-items">
+                      <img src="./assets/images/cs4.svg" alt="watch icon" />
+                      <span>20 Lessons</span>
+                    </div>
                   </div>
                 </div>
-                <div class="divider"></div>
-                <div class="course-card-footer">
-                  <div class="course-price">
-                    <span class="deleted-price">$29</span>
-                    <span class="free-price">Free</span>
+                <div class="course-content-footer">
+                  <div class="divider"></div>
+                  <div class="course-card-footer">
+                    <div class="course-price">
+                      <span class="deleted-price">$29</span>
+                      <span class="free-price">Free</span>
+                    </div>
+                    <button class="btn">View More</button>
                   </div>
-                  <button class="btn">View More</button>
                 </div>
               </div>
             </div>
@@ -293,11 +389,15 @@
 
           <div class="pagination-container">
             <div class="pagination">
-              <a href="courses.html" class="pagination-item pagination-arrow"> ‹ </a>
+              <a href="courses.html" class="pagination-item pagination-arrow">
+                ‹
+              </a>
               <a href="courses.html" class="pagination-item active"> 1 </a>
               <a href="courses.html" class="pagination-item"> 2 </a>
               <a href="courses.html" class="pagination-item"> 3 </a>
-              <a href="courses.html" class="pagination-item pagination-arrow"> › </a>
+              <a href="courses.html" class="pagination-item pagination-arrow">
+                ›
+              </a>
             </div>
           </div>
         </section>

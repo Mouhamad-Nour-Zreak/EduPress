@@ -1,0 +1,149 @@
+/* FAQ Section */
+.faq-section {
+  padding: var(--section-vertical-padding) var(--section-horizontal-padding) 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.faq-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* Accordion Styles */
+.accordion-item {
+  background-color: var(--white-grey-color);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.accordion-item:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.accordion-header {
+  position: relative;
+}
+
+.accordion-input {
+  display: none;
+}
+
+.accordion-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 30px;
+  font-family: var(--exo-font-family);
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.accordion-label:hover {
+  color: var(--primary-color);
+}
+
+.accordion-icon {
+  font-size: 14px;
+  color: #999;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Expanded state */
+.accordion-input:checked + .accordion-label {
+  color: var(--primary-color);
+}
+
+.accordion-input:checked + .accordion-label .accordion-icon {
+  transform: rotate(180deg);
+  color: var(--primary-color);
+}
+
+/* Content */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.accordion-input:checked ~ .accordion-content {
+  max-height: 500px;
+  padding: 0 30px 24px 30px;
+}
+
+.accordion-text {
+  font-family: var(--jost-font-family);
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-secondary-color);
+}
+
+.faq-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.faq-illustration img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  background-position: bottom;
+}
+
+@media (max-width: 968px) {
+  .faq-container {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .faq-illustration {
+    order: -1;
+    padding: 20px 20px 0;
+  }
+
+  .section-title.section-title {
+    text-align: start;
+  }
+}
+
+@media (max-width: 768px) {
+  .accordion-label {
+    padding: 20px 24px;
+    font-size: 16px;
+  }
+
+  .accordion-input:checked ~ .accordion-content {
+    padding: 0 24px 20px 24px;
+  }
+
+  .accordion-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .accordion-label {
+    padding: 18px 20px;
+    font-size: 15px;
+  }
+
+  .accordion-input:checked ~ .accordion-content {
+    padding: 0 20px 18px 20px;
+  }
+}
+
+.accordion-icon::before {
+  content: "›";
+  display: inline-block;
+  transform: rotate(90deg);
+  font-size: 20px;
+}

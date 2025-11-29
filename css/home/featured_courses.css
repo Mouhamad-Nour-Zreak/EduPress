@@ -149,9 +149,7 @@
   }
 }
 
-
-@media (max-width: 768px) {
-
+@media (max-width: 501px) {
   .fetured-courses-container {
     padding: var(--section-vertical-padding) 20px;
   }
@@ -164,6 +162,7 @@
 
   .fetured-courses-container .course-card {
     border-radius: 16px;
+    margin: 0 clamp(15px , 5vw, 25px);
   }
 
   .fetured-courses-container .course-image img {
