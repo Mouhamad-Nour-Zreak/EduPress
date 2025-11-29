@@ -318,6 +318,11 @@
     display: none;
   }
 
+  .list-items img,
+  .list-items span {
+    display: none;
+  }
+
   .courses-header {
     flex-direction: column;
     align-items: flex-start;
@@ -347,6 +352,11 @@
 }
 
 @media (max-width: 501px) {
+  .list-items img,
+  .list-items span {
+    display: none;
+  }
+
   .courses-actions .menu-view,
   .network-view {
     display: none;
