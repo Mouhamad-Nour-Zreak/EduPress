@@ -28,6 +28,8 @@
     <link rel="stylesheet" href="./css/utils/nav.css" />
     <link rel="stylesheet" href="./css/utils/footer.css" />
     <link rel="stylesheet" href="./css/utils/mobile-nav.css" />
+    <link rel="stylesheet" href="./css/blog/blog.css" />
+    <link rel="stylesheet" href="./css/utils/pagination.css" />
   </head>
   <body>
     <input type="checkbox" id="hamburger-toggle" class="hamburger-toggle" />
@@ -72,7 +74,191 @@
         </div>
       </header>
 
-      <main></main>
+      <main>
+        <input
+          type="radio"
+          name="view"
+          id="grid-view"
+          class="view-toggle"
+          checked
+        />
+        <input type="radio" name="view" id="list-view" class="view-toggle" />
+        <section class="all-courses-container">
+          <div class="courses-header">
+            <h2 class="section-title">All Articles</h2>
+            <div class="courses-actions">
+              <div class="search-container">
+                <input
+                  type="search"
+                  class="search-input"
+                  placeholder="Search"
+                />
+                <img
+                  class="search-button"
+                  src="./assets/images/pure_search.svg"
+                  alt="search"
+                />
+              </div>
+              <label for="grid-view" class="view-label">
+                <img
+                  src="./assets/images/network.svg"
+                  class="network-view"
+                  alt="network"
+                />
+              </label>
+              <label for="list-view" class="view-label">
+                <img
+                  src="./assets/images/menu.svg"
+                  class="menu-view"
+                  alt="menu"
+                />
+              </label>
+            </div>
+          </div>
+          <div class="courses-grid">
+            <!-- Card 1 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/b1.png" alt="Course Thumbnail" />
+              </div>
+              <div class="course-content">
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>Jan 24, 2023</span>
+                  </div>
+                </div>
+                <p class="blog-card-text">
+                  Looking for an amazing & well-functional LearnPress WordPress
+                  Theme?...
+                </p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/b2.png" alt="Course Thumbnail" />
+              </div>
+              <div class="course-content">
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>Jan 24, 2023</span>
+                  </div>
+                </div>
+                <p class="blog-card-text">
+                  Looking for an amazing & well-functional LearnPress WordPress
+                  Theme?...
+                </p>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/b3.png" alt="Course Thumbnail" />
+              </div>
+              <div class="course-content">
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>Jan 24, 2023</span>
+                  </div>
+                </div>
+                <p class="blog-card-text">
+                  Looking for an amazing & well-functional LearnPress WordPress
+                  Theme?...
+                </p>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/b4.png" alt="Course Thumbnail" />
+              </div>
+              <div class="course-content">
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>Jan 24, 2023</span>
+                  </div>
+                </div>
+                <p class="blog-card-text">
+                  Looking for an amazing & well-functional LearnPress WordPress
+                  Theme?...
+                </p>
+              </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/b5.png" alt="Course Thumbnail" />
+              </div>
+              <div class="course-content">
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>Jan 24, 2023</span>
+                  </div>
+                </div>
+                <p class="blog-card-text">
+                  Looking for an amazing & well-functional LearnPress WordPress
+                  Theme?...
+                </p>
+              </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="course-card">
+              <div class="course-image">
+                <img src="./assets/images/b6.png" alt="Course Thumbnail" />
+              </div>
+              <div class="course-content">
+                <h3 class="course-title">
+                  Create an LMS Website with LearnPress
+                </h3>
+                <div class="course-info">
+                  <div class="course-info-item">
+                    <img src="./assets/images/cs1.svg" alt="study icon" />
+                    <span>Jan 24, 2023</span>
+                  </div>
+                </div>
+                <p class="blog-card-text">
+                  Looking for an amazing & well-functional LearnPress WordPress
+                  Theme?...
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pagination-container">
+            <div class="pagination">
+              <a href="courses.html" class="pagination-item pagination-arrow">
+                ‹
+              </a>
+              <a href="courses.html" class="pagination-item active"> 1 </a>
+              <a href="courses.html" class="pagination-item"> 2 </a>
+              <a href="courses.html" class="pagination-item"> 3 </a>
+              <a href="courses.html" class="pagination-item pagination-arrow">
+                ›
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
 
       <!-- Footer -->
       <footer>
