@@ -12,7 +12,6 @@
   margin-top: 50px;
 }
 
-/* Accordion Styles */
 .accordion-item {
   background-color: var(--white-grey-color);
   border-radius: 12px;
@@ -57,7 +56,6 @@
   transition: transform 0.3s ease, color 0.3s ease;
 }
 
-/* Expanded state */
 .accordion-input:checked + .accordion-label {
   color: var(--primary-color);
 }
@@ -67,7 +65,6 @@
   color: var(--primary-color);
 }
 
-/* Content */
 .accordion-content {
   max-height: 0;
   overflow: hidden;
