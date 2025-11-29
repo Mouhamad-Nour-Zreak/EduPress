@@ -41,9 +41,9 @@
 
 @media (max-width: 992px) {
   .hero {
-    height: 70%;
+    height: auto;
     position: static;
-    width: 100vw;
+    width: 100%;
     background: linear-gradient(to right, #fff5be, #d0f7ea);
     padding: 100px 20px;
   }
@@ -58,5 +58,27 @@
 
   .hero-img {
     display: none;
+  }
+
+  .hero-content h1 {
+    max-width: 100%;
+  }
+
+  .hero-content p {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 80px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
   }
 }

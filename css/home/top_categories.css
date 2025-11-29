@@ -53,31 +53,43 @@
   object-fit: contain;
 }
 
-@media (max-width: 501px) {
+  /* @media (max-width: 1200px) {
+    .categories-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  } */
+
+@media (max-width: 992px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
   .top-categories-container {
     padding: var(--section-vertical-padding) 20px;
   }
-
   .categories-grid {
-    grid-template-columns: repeat(1, 1fr);
-    gap: clamp(10px, 5vw, 20px);
-    padding: 20px 40px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 40px;
   }
 
   .category-card {
-    padding: clamp(20px, 10vw, 40px) 0;
+    padding: 25px 0;
   }
 
   .category-card h3 {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .category-card p {
-    font-size: clamp(18px, 2vw, 24px);
-  }
-
-  .category-card img {
-    width: clamp(32px, 4vw, 40px);
-    height: clamp(32px, 4vw, 40px);
+    font-size: 16px;
   }
 }

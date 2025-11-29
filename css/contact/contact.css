@@ -204,16 +204,23 @@
 }
 
 @media (max-width: 768px) {
-  .direct-line-title,
-  .contact-form-title {
-    font-size: 24px;
+  .contact-section {
+    padding: 40px 20px;
   }
 
-  .primary-button:active {
-    transform: scale(1.05);
-    background-color: white;
-    color: var(--primary-color);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  .direct-line-title,
+  .contact-form-title {
+    font-size: 28px;
+  }
+
+  .form-notice,
+  .checkbox-label {
+    font-size: 16px;
+  }
+
+  .contact-form button.primary-button {
+    width: 100%;
+    text-align: center;
   }
 }
 
@@ -229,5 +236,10 @@
 
   .contact-value {
     font-size: 14px;
+  }
+
+  .direct-line-title,
+  .contact-form-title {
+    font-size: 24px;
   }
 }

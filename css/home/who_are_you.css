@@ -99,3 +99,48 @@
     margin-left: 0;
   }
 }
+
+@media (max-width: 992px) {
+  .who-you-are-content {
+    flex-direction: column;
+    gap: 20px;
+    width: 90%;
+  }
+}
+
+/* @media (max-width: 576px) {
+  .who-you-are-container {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  .who-you-are-img {
+    display: none;
+  }
+
+  .who-you-are-content {
+    position: static;
+    transform: none;
+    background-color: var(--white-grey-color);
+    padding: 30px;
+    border-radius: 15px;
+  }
+
+  .title h4 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .buttons button {
+    margin-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+} */
+

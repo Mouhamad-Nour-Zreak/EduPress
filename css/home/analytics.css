@@ -1,64 +1,67 @@
 .analytics-container {
   padding: 0 var(--section-horizontal-padding) var(--section-vertical-padding);
+}
 
-  .analytics-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: clamp(15px, 3vw, 30px);
-  }
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(15px, 3vw, 30px);
+}
 
-  .analytics-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: clamp(15px, 4vw, 25px) 0;
-    gap: clamp(15px, 3vw, 20px);
-    border-radius: 20px;
-    transition: all 0.3s ease;
-    cursor: pointer;
-    text-align: center;
-    background-color: var(--white-grey-color);
+.analytics-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(15px, 4vw, 25px) 0;
+  gap: clamp(15px, 3vw, 20px);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+  background-color: var(--white-grey-color);
+}
 
-    h3 {
-      font-family: var(--exo-font-family);
-      font-weight: 600;
-      font-size: 32px;
-      color: var(--primary-color);
-    }
+.analytics-card h3 {
+  font-family: var(--exo-font-family);
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--primary-color);
+}
 
-    p {
-      font-family: var(--jost-font-family);
-      font-size: clamp(14px, 2vw, 18px);
-      font-weight: 500;
-    }
+.analytics-card p {
+  font-family: var(--jost-font-family);
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 500;
+}
 
-    &:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    }
-  }
+.analytics-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 @media (max-width: 992px) {
-  .analytics-container .analytics-grid {
+  .analytics-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 576px) {
-  .analytics-container .analytics-grid {
+  .analytics-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 
-  .analytics-container .analytics-card {
-    margin: 0 clamp(30px , 5vw , 50px);
-    aspect-ratio: 1.5 / 1;
+  .analytics-card {
+    margin: 0 clamp(30px, 5vw, 50px);
+    padding: 20px;
+  }
 
-    p {
-      font-family: var(--jost-font-family);
-      font-weight: 500;
-      font-size: 18px;
-    }
+  .analytics-card h3 {
+    font-size: 28px;
+  }
+
+  .analytics-card p {
+    font-size: 16px;
   }
 }

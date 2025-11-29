@@ -1,40 +1,58 @@
 .learnpress-certificate-container {
   padding: 0 var(--section-horizontal-padding);
-
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 125px;
+}
+
+.learnpress-certificate-cover-img {
+  width: clamp(500px, 35vw, 750px);
+}
+
+.learnpress-certificate-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.learnpress-certificate-content h2 {
+  font-family: var(--exo-font-family);
+  font-weight: 600;
+  font-size: 32px;
+  max-width: 350px;
+}
+
+.learnpress-certificate-content p {
+  font-family: var(--jost-font-family);
+  font-weight: 400;
+  font-size: 18px;
+  max-width: 500px;
+}
+
+.learnpress-certificate-content span {
+  font-family: var(--jost-font-family);
+  font-weight: 400;
+  font-size: 18px;
+}
+
+@media (max-width: 992px) {
+  .learnpress-certificate-container {
+    gap: 50px;
+  }
 
   .learnpress-certificate-cover-img {
-    width: clamp(500px, 35vw, 750px);
+    width: 45%;
   }
-  .learnpress-certificate-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: left;
-    gap: 20px;
 
-    h2 {
-      font-family: var(--exo-font-family);
-      font-weight: 600;
-      font-size: 32px;
-      max-width: 350px;
-    }
+  .learnpress-certificate-content h2 {
+    font-size: 28px;
+  }
 
-    p {
-      font-family: var(--jost-font-family);
-      font-weight: 400;
-      font-size: 18px;
-      max-width: 500px;
-    }
-
-    span {
-      font-family: var(--jost-font-family);
-      font-weight: 400;
-      font-size: 18px;
-    }
+  .learnpress-certificate-content p {
+    font-size: 16px;
   }
 }
 
@@ -43,10 +61,38 @@
     margin-top: 20px;
     flex-direction: column-reverse;
     gap: 25px;
+    padding: 0 20px;
+    text-align: center;
   }
 
-  .learnpress-certificate-container .learnpress-certificate-cover-img {
-    width: 100%;
+  .learnpress-certificate-cover-img {
+    width: 80%;
     margin-bottom: 20px;
+  }
+
+  .learnpress-certificate-content {
+    align-items: flex-start;
+  }
+
+  .learnpress-certificate-content h2 {
+    max-width: 100%;
+  }
+
+  .learnpress-certificate-content p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .learnpress-certificate-cover-img {
+    width: 100%;
+  }
+
+  .learnpress-certificate-content h2 {
+    font-size: 24px;
+  }
+
+  .learnpress-certificate-content p {
+    font-size: 14px;
   }
 }

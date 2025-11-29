@@ -155,8 +155,8 @@
 }
 
 @media (max-width: 768px) {
-  body {
-    padding: 15px;
+  .auth-section {
+    padding: 40px 20px;
   }
 
   .form-card {
@@ -167,15 +167,13 @@
     font-size: 28px;
     margin-bottom: 30px;
   }
-
-  .primary-button:active {
-    transform: scale(1.02);
-    background-color: var(--primary-color);
-    box-shadow: 0 4px 15px rgba(255, 120, 45, 0.3);
-  }
 }
 
 @media (max-width: 480px) {
+  .auth-section {
+    padding: 20px 10px;
+  }
+
   .form-card {
     padding: 30px 20px;
   }
@@ -187,5 +185,15 @@
   .form-input {
     font-size: 14px;
     padding: 13px 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .form-card {
+    padding: 25px 15px;
+  }
+
+  .form-title {
+    font-size: 22px;
   }
 }

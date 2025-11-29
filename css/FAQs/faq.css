@@ -116,6 +116,10 @@
 }
 
 @media (max-width: 768px) {
+  .faq-section {
+    padding: 40px 20px 0;
+  }
+
   .accordion-label {
     padding: 20px 24px;
     font-size: 16px;

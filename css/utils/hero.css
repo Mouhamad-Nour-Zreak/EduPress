@@ -32,6 +32,28 @@
 
 @media (max-width: 768px) {
   .hero {
-    padding: 20px 20px;
+    padding: 15px 20px;
+  }
+
+  .hero a,
+  .hero span {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 10px 15px;
+  }
+
+  .hero a,
+  .hero span {
+    font-size: 12px;
+  }
+
+  .hero img {
+    width: 16px;
+    height: 16px;
+    margin: 0 8px;
   }
 }
